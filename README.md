@@ -76,4 +76,4 @@ Most of that is internal or client work, so it stays private.
 
 I'm interested in devtools, workflows, and anything music related. Reach out to me if you want to have a chat!
 
-- Email: [your@email.com](mailto:absvalla@gmail.com)
+- Email: [absvalla@gmail.com](mailto:absvalla@gmail.com)
