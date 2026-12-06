@@ -1,0 +1,43 @@
+name: Profile summary cards
+
+# Regenerates the stats cards used by README.md.
+# One run per theme so the README can switch with prefers-color-scheme.
+# Run it manually once after cloning to produce the SVGs for the first time.
+
+on:
+  schedule:
+    - cron: "0 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  cards:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Light theme
+        uses: vn7n24fzkq/github-profile-summary-cards@release
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          USERNAME: abhinavdevarakonda
+          BRANCH_NAME: main
+          THEME: github
+          # Coursework and large generated codebases, kept out so the numbers
+          # describe what I write now rather than what I once submitted.
+          EXCLUDE_REPOS: "school-programs,careersuite,Simba-Validation-Agent,over_under_invoice"
+          AUTO_PUSH: true
+
+      - name: Dark theme
+        uses: vn7n24fzkq/github-profile-summary-cards@release
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          USERNAME: abhinavdevarakonda
+          BRANCH_NAME: main
+          THEME: github_dark
+          EXCLUDE_REPOS: "school-programs,careersuite,Simba-Validation-Agent,over_under_invoice"
+          AUTO_PUSH: true
