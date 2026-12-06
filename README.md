@@ -1,80 +1,79 @@
-# Abhinav Devarakonda
+# Hi, I'm Abhinav
 
-Backend and systems engineer in Bengaluru. I build tools that make a codebase
-readable — execution flow, endpoints, dependencies — mostly in Go and Python.
+I'm a backend/infra engineer in Bengaluru. I write mostly Go and Python, and I like
+building tools that are fun provide some pain control.
 
-Currently a software engineer at SimplyFi. `cadr` is what I maintain on my own
-time, and it is the work I would want judged first.
+These days I've been working on `cadr`, a terminal tool that shows what
+your code does while it runs (helpful for agents too!). If you're into devtools, TUIs, or
+anything that runs locally instead of in someone's cloud, I'd like to hear what
+you're working on.
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/github_dark/0-profile-details.svg">
-    <img src="./profile-summary-card-output/github/0-profile-details.svg" alt="Profile summary" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/github_dark/3-stats.svg">
+    <img src="./profile-summary-card-output/github/3-stats.svg" alt="Total stars, commits, pull requests, issues and repositories contributed to" width="340">
   </picture>
 </p>
 
-| | |
-|:--:|:--:|
-| <picture><source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/github_dark/3-stats.svg"><img src="./profile-summary-card-output/github/3-stats.svg" alt="Commit and contribution stats" width="100%"></picture> | <picture><source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/github_dark/4-productive-time.svg"><img src="./profile-summary-card-output/github/4-productive-time.svg" alt="Commits by hour" width="100%"></picture> |
+## cadr
 
----
+Your codebase, while it runs. Tree-sitter builds a graph of your files,
+functions and endpoints. Small runtime probes stream real function calls back
+over a Unix socket. A terminal UI paints live traffic on top of that graph, so a
+request you fire off shows up as a hot path through your own code. There's a CLI
+and an MCP server as well, so an agent can ask the same questions. Nothing
+leaves your machine.
 
-## Selected work
+<p align="center">
+  <img src="https://raw.githubusercontent.com/abhinavdevarakonda/cadr/main/assets/cadr-demo.gif" alt="cadr tracing a running application in the terminal" width="850">
+</p>
 
-### cadr — the cadastre for your codebase
+It's at v0.5.0, so there are still rough edges. If you try it and something
+breaks, I'd genuinely like to know.
 
-A terminal workspace that maps what your code actually does. Tree-sitter builds
-a static graph of files, functions and endpoints; zero-dependency runtime probes
-stream real function entries and exits over a Unix socket; a TUI overlays live
-traffic on that static tree. Ships a trace CLI and an MCP server so agents can
-query the same graph. 100% local, no cloud, no agent to install. Crashes are
-attributed to the function that owns the failing line.
+[repo](https://github.com/abhinavdevarakonda/cadr) / [releases](https://github.com/abhinavdevarakonda/cadr/releases) / [docs](https://github.com/abhinavdevarakonda/cadr/tree/main/docs) / [open an issue](https://github.com/abhinavdevarakonda/cadr/issues)
 
-`Go` · `Tree-sitter` · `Bubbletea` · `MCP` · v0.5.0 · 107 commits
+## Other things I've built
 
-[repo](https://github.com/abhinavdevarakonda/cadr) · [releases](https://github.com/abhinavdevarakonda/cadr/releases) · [docs](https://github.com/abhinavdevarakonda/cadr/tree/main/docs)
-
-| Project | Stack | What it is |
-|---|---|---|
-| [yicio](https://github.com/abhinavdevarakonda/yicio) | Python, FastAPI, Svelte 5, SQLite | A personal front-end over Lidarr. Artist portraits, a biography, MusicBrainz producer and feature credits that connect one artist to another, authored playlists, a release calendar, and pages that still render with the network unplugged. |
-| [dotfiles](https://github.com/abhinavdevarakonda/dotfiles) | Lua, Shell, GLSL | The daily driver, kept portable: Neovim in Lua, zsh, tmux, sketchybar and aerospace, and a Ghostty shader. |
+| Project | What it is |
+|---|---|
+| [yicio (wip)](https://github.com/abhinavdevarakonda/yicio) | A personal front end for Lidarr. Artist portraits and biographies, producer and feature credits that connect one artist to another, playlists you can style yourself, a release calendar, and pages that still work when the network is down. Python and FastAPI behind a Svelte front end. |
+| [dotfiles](https://github.com/abhinavdevarakonda/dotfiles) | My daily setup, kept portable across machines. Neovim in Lua, zsh, tmux, sketchybar and aerospace |
 
 ## Languages
 
-Measured by bytes across the repositories I actively maintain, so it reflects
-what I write rather than years of coursework sitting in old repos.
+Go and Python are most of what I write, with Svelte and TypeScript whenever
+there's a front end to build. The rest show up now and then.
 
-| Language | Share | Where it shows up |
-|---|---|---|
-| Go | 37% | cadr, crossed, small CLIs |
-| Python | 35% | yicio backend, tracing probes, tooling |
-| TypeScript / Svelte | 10% | yicio frontend |
-| HTML / CSS / JavaScript | 14% | crossed client, yicio, sketches |
-| Lua / Shell | 2% | dotfiles |
-| C | 1% | K&R exercises, small tools from scratch |
+- **Go** for cadr, crossed, and most small CLIs
+- **Python** for the yicio backend, tracing probes, and general tooling
+- **TypeScript and Svelte** for the yicio front end
+- **C** for small tools written from scratch, and K&R exercises
+- **Lua and Shell** for my dotfiles and pain control
 
-## Toolbox
+## What I work with
 
-Go, Python (FastAPI), SQLite and Postgres, Svelte and TypeScript, Bubbletea,
+Go, Python with FastAPI, SQLite and Postgres, Svelte and TypeScript, Bubbletea,
 Tree-sitter, Docker, Linux, Neovim.
 
 ## Work
 
-At SimplyFi, shipped into POC or sign-off:
+I'm a software engineer at SimplyFi. The short version of what I've shipped
+there:
 
-1. A payments and digital-worker POC demoed to a US bank, with the SWIFT code
-   validation path reworked.
-2. Converted a hardcoded validation layer into a generic rule registry that now
-   serves several products instead of one.
-3. NLP-to-SQL and SQL-to-graph modules, built once and reused across three
+1. A payments and digital worker POC we demoed to a US bank, including a rework
+   of the SWIFT code validation path.
+2. A hardcoded validation layer that I turned into a generic rule registry. It
+   now serves several products instead of one.
+3. NLP to SQL and SQL to graph modules, written once and reused across three
    projects.
-4. Careersuite POC: avatar module, mentor-mentee graphs, OCR and RAG for tutors,
-   taken to sign-off alongside the client's frontend team.
-5. Two AI-generated codebases rebuilt to a working state, each with 100+ passing
-   test cases.
+4. Two AI generated codebases rebuilt into working shape, each with over 100
+   passing tests. I'm adding this because everyone knows that's a pain (but cadr helps ;) )
 
-Most of this is internal or client work and stays private.
+Most of that is internal or client work, so it stays private.
 
----
+## Contact me
 
-GitHub is the main place I write in public.
+I'm interested in devtools, workflows, and anything music related. Reach out to me if you want to have a chat!
+
+- Email: [your@email.com](mailto:absvalla@gmail.com)
