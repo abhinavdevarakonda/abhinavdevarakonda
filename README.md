@@ -28,7 +28,7 @@ leaves your machine.
   <img src="https://raw.githubusercontent.com/abhinavdevarakonda/cadr/main/assets/cadr-demo.gif" alt="cadr tracing a running application in the terminal" width="850">
 </p>
 
-It's at v0.5.0, so there are still rough edges. If you try it and something
+It's at v0.5.1, so there are still rough edges. If you try it and something
 breaks, I'd genuinely like to know.
 
 [repo](https://github.com/abhinavdevarakonda/cadr) / [releases](https://github.com/abhinavdevarakonda/cadr/releases) / [docs](https://github.com/abhinavdevarakonda/cadr/tree/main/docs) / [open an issue](https://github.com/abhinavdevarakonda/cadr/issues)
