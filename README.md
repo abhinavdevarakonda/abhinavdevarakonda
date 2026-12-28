@@ -1,7 +1,7 @@
 # Hi, I'm Abhinav
 
 I'm a backend/infra engineer in Bengaluru. I write mostly Go and Python, and I like
-building tools that are fun provide some pain control.
+building tools that are fun and provide some pain control.
 
 These days I've been working on `cadr`, a terminal tool that shows what
 your code does while it runs (helpful for agents too!). If you're into devtools, TUIs, or
